@@ -1,6 +1,6 @@
 # The sharp binary constant for deterministic natural latents (BIN-C2)
 
-**[Read the manuscript (PDF, 6 pages)](experiments/E002-price/BinaryLatents.pdf)** · [Source text, revised after review](experiments/E002-price/PROOF.md) · [Interactive explainer](site/index.html) ([live](https://natural-latents-binary-c2-production.up.railway.app)) · discussion in [Olson's repository](OLSON_ISSUE_URL)
+**[Read the manuscript (PDF, 6 pages)](experiments/E002-price/BinaryLatents.pdf)** · [Source text, revised after review](experiments/E002-price/PROOF.md) · [Interactive explainer](site/index.html) ([live](https://natural-latents-binary-c2-production.up.railway.app)) · discussion in [Olson's repository](https://github.com/AlexisOlson/stochastic-to-deterministic-latents/issues/18)
 
 Two binary observations $U, V$ can share a randomized explanation $L$ that is cheaper than any deterministic summary $g(U,V)$. The cost of an explanation is
 $$D(L)=I(U;V\mid L)+I(L;U\mid V)+I(L;V\mid U),$$
