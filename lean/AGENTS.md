@@ -6,8 +6,8 @@ some binary law has `T p > 1.8183 · tau p`. It builds on Alexis Olson's Lean pr
 
 ## Setup
 
-- Lean 4.33.0-rc2 through elan: run `export PATH=$HOME/.elan/bin:$PATH` first.
-- Mathlib is pinned at `51e6992` and prebuilt. Olson's project and its upstream `stoch_to_det` are prebuilt too.
+- Lean 4.37.1 through elan. Run `export PATH=$HOME/.elan/bin:$PATH` first.
+- Mathlib is pinned at `58f6e1a` and prebuilt. The necessary modules from Olson's project and `stoch_to_det` are prebuilt too.
   Sources are in `.lake/packages/<name>`. Search them with `grep -rn` to find lemma names; check names before using
   one from memory.
 - Olson's project already proves certificate-free log bounds and binary entropy evaluations (see

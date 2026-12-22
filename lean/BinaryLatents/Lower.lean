@@ -1,4 +1,5 @@
-import StochasticToDeterministicLatents
+import StochasticToDeterministicLatents.Latent
+import stoch_to_det.Envelope
 import BinaryLatents.CodeScore
 import BinaryLatents.LogBounds
 
@@ -21,7 +22,7 @@ compared in nats (`log 2 ×` Olson's bits), where both sides are explicit combin
 `η = Real.negMulLog` at the fourteen rationals `k / 10⁴` bracketed in `BinaryLatents.LogBounds`.
 
 * **`tau` from above.** The two-label latent `LW` mixes `q₁ = (8450, 549, 549, 452) / 10⁴` and its
-  diagonal swap `q₂` with weights `2123/3999` and `1876/3999`. Olson's `latent_score_eq` gives
+  diagonal swap `q₂` with weights `2123/3999` and `1876/3999`. `stoch_to_det.Latent.score_eq` gives
   `score = Psi p - ∑ λᵥ Phi qᵥ`, which is at most `0.190256489306` nats
   (`log_two_mul_score_LW_le`); `tau_le_score` transfers this to `tau`.
 * **`T` from below.** By `BinaryLatents.CodeScore`, every code `g` has
@@ -33,6 +34,7 @@ compared in nats (`log 2 ×` Olson's bits), where both sides are explicit combin
 -/
 
 open StochasticToDeterministicLatents
+open stoch_to_det (Psi Phi)
 
 namespace BinaryLatents
 
@@ -199,7 +201,7 @@ noncomputable def LW : Latent pW where
 
 /-- The latent's score is at most `0.190256489306` nats. -/
 theorem log_two_mul_score_LW_le : Real.log 2 * LW.score ≤ 190256489306 / 10 ^ 12 := by
-  rw [latent_score_eq pW_isPMF LW]
+  rw [Latent.score, stoch_to_det.Latent.score_eq pW_isPMF LW]
   have hsum : ∑ v, LW.prior v * Phi (LW.comp v)
       = 2123 / 3999 * Phi q₁ + 1876 / 3999 * Phi q₂ := by
     show ∑ v : Fin 2, (![2123 / 3999, 1876 / 3999] : Fin 2 → ℝ) v

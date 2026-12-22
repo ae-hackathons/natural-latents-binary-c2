@@ -1,4 +1,4 @@
-import StochasticToDeterministicLatents
+import StochasticToDeterministicLatents.Deterministic
 
 /-!
 # The deterministic score of a binary code, block by block
@@ -18,6 +18,7 @@ The last section writes Olson's `Psi` and `Phi` in nats the same way, for the la
 -/
 
 open StochasticToDeterministicLatents
+open stoch_to_det (Psi Phi)
 
 namespace BinaryLatents
 

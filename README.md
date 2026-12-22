@@ -29,7 +29,7 @@ cd ../E003-stress && python3 stress.py                                    # a fe
 
 Expected output is in the `.log` files next to each script. `verify.py --arb` and `stress.py --arb` use python-flint 0.9.0 as a second arithmetic backend.
 
-Lean (the lower bound): see [lean/README.md](lean/README.md). The project depends on Olson's repository at commit `a35ae22` and uses his definitions of $T$, $\tau$ and probability laws unchanged.
+The [lower-bound proof](lean/README.md) runs on Lean and Mathlib 4.37.1. It uses Olson's definitions of $T$, $\tau$ and probability laws unchanged at commit `a35ae22`.
 
 ## Layout
 

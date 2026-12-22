@@ -1,4 +1,5 @@
-import StochasticToDeterministicLatents
+import StochasticToDeterministicLatents.Binary.FactorTwo.LogSeries
+import Mathlib.Analysis.Complex.ExponentialBounds
 
 /-!
 # Rational enclosures of the logarithms the witness needs
