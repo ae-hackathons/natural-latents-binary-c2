@@ -1,0 +1,39 @@
+seed 7
+peak [0.10980780979351126267632400000000, 0.10980780979351126267832400000000] [0.02471729886845020076556373000000, 0.02471729886845020084556373000000] ratio [1.81837620155244576015138075196381, 1.81837620155244578354676772058443]
+cell order [3, 1, 0, 2] tied labeled maps 40
+Counter({'local': 78})
+seam intervals 5
+through 50 {'one': 174, 'two': 11, 'constant': 138}
+through 100 {'one': 244, 'two': 24, 'constant': 180}
+through 107 {'one': 272, 'two': 28, 'constant': 187}
+through 113 {'one': 307, 'two': 58, 'constant': 193, 'peak': 11}
+through 140 {'one': 343, 'two': 77, 'constant': 207, 'peak': 11}
+through 50 {'one': 232, 'two': 29, 'constant': 170}
+negative control rejected at [(77341796, 77341797), (0, 6), (0, 3)]
+PASS 7
+seed 104729
+peak [0.10980780979351126267632400000000, 0.10980780979351126267832400000000] [0.02471729886845020076556373000000, 0.02471729886845020084556373000000] ratio [1.81837620155244576015138075196381, 1.81837620155244578354676772058443]
+cell order [0, 3, 2, 1] tied labeled maps 40
+Counter({'local': 77})
+seam intervals 5
+through 50 {'one': 166, 'two': 15, 'constant': 127}
+through 100 {'one': 239, 'two': 25, 'constant': 184}
+through 107 {'one': 264, 'two': 28, 'constant': 191}
+through 113 {'one': 299, 'two': 56, 'constant': 199, 'peak': 15}
+through 140 {'one': 333, 'two': 75, 'constant': 215, 'peak': 15}
+through 50 {'one': 236, 'two': 34, 'constant': 148}
+negative control rejected at [(77341796, 77341797), (0, 10), (0, 2)]
+PASS 104729
+seed 991
+peak [0.10980780979351126267632400000000, 0.10980780979351126267832400000000] [0.02471729886845020076556373000000, 0.02471729886845020084556373000000] ratio [1.81837620155244576015138075196381, 1.81837620155244578354676772058443]
+cell order [2, 0, 3, 1] tied labeled maps 40
+Counter({'local': 90})
+seam intervals 6
+through 50 {'one': 181, 'two': 9, 'constant': 136}
+through 100 {'one': 253, 'two': 24, 'constant': 185}
+through 107 {'one': 277, 'two': 27, 'constant': 191}
+through 113 {'one': 319, 'two': 53, 'constant': 198, 'peak': 12}
+through 140 {'one': 349, 'two': 69, 'constant': 212, 'peak': 12}
+through 50 {'one': 245, 'two': 33, 'constant': 164}
+negative control rejected at [(77341796, 77341797), (0, 6), (0, 3)]
+PASS 991

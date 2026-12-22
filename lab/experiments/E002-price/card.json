@@ -1,0 +1,152 @@
+{
+ "schema": 2,
+ "id": "E002",
+ "home": "binary",
+ "slug": "price",
+ "title": "What is the sharp binary cost of determinism?",
+ "template": "theory",
+ "narrative": "N01",
+ "secondary": [],
+ "serves": [],
+ "pool": false,
+ "explore_deadline": "",
+ "hunch": "",
+ "hunch_id": "",
+ "state": "done",
+ "verdict": "GO",
+ "status": "Registered; step 0 next",
+ "latest": "Asymmetric optimizer and sharp constant established by a computer-assisted proof subject to outside review.",
+ "next": "Obtain outside specialist review of the manuscript and the checker.",
+ "question": "What is the optimal uniform multiplier for binary natural latents?",
+ "why": "A deterministic explanation is easier to read. Can we quantify exactly the price of removing randomness?",
+ "design": "Use the stochastic contact formula. Bound the minimum of explicit deterministic codes globally and check every partition at a matching law.",
+ "kill": "A violating table, uncovered parameter region or unresolved equality excludes a sharp conclusion.",
+ "kill_met": false,
+ "new_angle": "",
+ "next_test": "",
+ "compute": "",
+ "models": "",
+ "code": [],
+ "jobs": "binary-E002",
+ "depends_on": [],
+ "knowledge": [],
+ "cites": [],
+ "objective_version": 1,
+ "design_fields": {
+  "model": "Binary observations. Finite auxiliaries, sum of three conditional mutual informations, no prescribed cardinality.",
+  "assumptions": "Use Olson’s exact full-support optimum and continuity transfer. Include arbitrary skew, degeneracies and ties.",
+  "prediction": "Sharp constant between 1.8176 and 1.85. Test the symmetric crossover from Seinari against asymmetric perturbations.",
+  "data_for_check": "Analytic proof or certified bounds over all laws, with exhaustive deterministic partition checks at a matching example. Random searches only generate leads."
+ },
+ "answers": {
+  "track": "Information theory of interpretable latent variables",
+  "novel": "The sharp upper bound and the asymmetric extremizer improve on Olson and the symmetric example of Seinari.",
+  "demo": "Compare the best stochastic score to every deterministic encoding with witness.py."
+ },
+ "plain": {
+  "one_line": "An asymmetric table attains the worst possible price of deterministic explanations for two bits.",
+  "findings": [
+   "The hardest binary table has unequal diagonal cells. Four encoders tie, and no other table up to symmetries attains this positive-cost ratio."
+  ],
+  "running": [],
+  "limits": [
+   "Binary observations only. Computer-assisted proof using published lemmas. No human peer review or new Lean formalization."
+  ]
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "A uniform sharp upper bound strictly below 1.85 holds, with all edges covered.",
+   "claim": "N01.C1",
+   "prior": 0.8,
+   "sense": "supports",
+   "status": "holds",
+   "result": "Global bound and uniqueness established",
+   "qualifier": "",
+   "evidence": [
+    "certified_upper",
+    "box_count",
+    "gap_away"
+   ],
+   "seeds": 0,
+   "families": [],
+   "since": "2026-12-22T13:42:35Z",
+   "registered_at": "2026-12-21T20:19:13Z",
+   "post_hoc": false
+  },
+  {
+   "id": "H2",
+   "statement": "A full support binary law attains the matching ratio strictly above 1.8176 at a tie of two or more deterministic codes.",
+   "claim": "N01.C2",
+   "prior": 0.83,
+   "sense": "supports",
+   "status": "holds",
+   "result": "Attained at four tied codes",
+   "qualifier": "",
+   "evidence": [
+    "certified_lower",
+    "tied_codes",
+    "partitions",
+    "rational_lower"
+   ],
+   "seeds": 0,
+   "families": [],
+   "since": "2026-12-22T13:42:35Z",
+   "registered_at": "2026-12-21T20:19:13Z",
+   "post_hoc": false
+  }
+ ],
+ "ladder": [
+  {
+   "step": 0,
+   "question": "Derive the prediction",
+   "cost": "hours",
+   "go": "a number or shape that data can check",
+   "approval": "",
+   "outcome": "pass",
+   "note": "Check for a diagonal perturbation beating the symmetric ratio, and a sharp crossover with the singleton.",
+   "at": "2026-12-21T20:19:32Z",
+   "started": "2026-12-21T20:19:13Z"
+  },
+  {
+   "step": 1,
+   "question": "Check it against data",
+   "cost": "varies",
+   "go": "the registered match criterion",
+   "approval": "",
+   "outcome": "pass",
+   "note": "Two interval backends, two independent mathematical reads and a rational witness satisfy both criteria.",
+   "at": "2026-12-22T13:42:35Z",
+   "started": "2026-12-21T20:19:32Z"
+  }
+ ],
+ "validity": {
+  "assumptions_stated": {
+   "result": "pass",
+   "note": "Finite latent alphabets, binary observations and the sum objective are explicit. Olson inputs are cited.",
+   "at": "2026-12-22T13:42:35Z"
+  },
+  "extra:negative_control": {
+   "result": "pass",
+   "note": "Both verifiers failed to certify an intentionally false outer bound of 1.6.",
+   "at": "2026-12-22T13:42:35Z"
+  }
+ },
+ "contributors": [
+  {
+   "kind": "agent",
+   "name": "director-binary",
+   "what": "created"
+  }
+ ],
+ "spent": {
+  "gpu_hours": 0.0,
+  "usd": 0.0
+ },
+ "amendments": 0,
+ "created": "2026-12-21T20:18:32Z",
+ "registered": "2026-12-21T20:19:13Z",
+ "done_at": "2026-12-22T13:44:50Z",
+ "sessions": [],
+ "reached": "done"
+}

@@ -1,0 +1,38 @@
+{
+ "registered_at": "2026-12-21T20:19:32Z",
+ "by": "scout-binary",
+ "question": "Is the exact binary sum-of-errors constant already proved?",
+ "kill": "Any earlier complete sharp proof rules out priority.",
+ "design": "Audit public repositories and cited research. This search follows an initial reading of Olson and Seinari.",
+ "design_fields": {
+  "date": "2026-12-21",
+  "queries": "binary natural latents, sharp C2, binary factor two, 1.817917, stochastic to deterministic",
+  "sources": "GitHub repositories, issues and pull requests, web search, LessWrong, arXiv",
+  "nearest_work": "Olson on binary laws and Seinari issue 17",
+  "how_this_differs": "Seek a sharp theorem uniformly over asymmetric laws."
+ },
+ "template": "literature",
+ "ladder": [
+  {
+   "step": 0,
+   "question": "Search",
+   "go": "the queries and sources are recorded"
+  },
+  {
+   "step": 1,
+   "question": "Read the nearest three",
+   "go": "how this differs is stated"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "No complete sharp binary proof was located in the sources searched.",
+   "claim": "",
+   "prior": 0.75,
+   "sense": "supports",
+   "registered_at": "2026-12-21T20:19:32Z"
+  }
+ ],
+ "amendments": []
+}

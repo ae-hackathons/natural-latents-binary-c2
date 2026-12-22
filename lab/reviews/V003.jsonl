@@ -1,0 +1,3 @@
+{"id": "V003", "target": "E002", "kind": "result", "time": "2026-12-22T13:42:35Z", "by": "runner-E002"}
+{"point": {"id": "P1", "text": "Specify that b and c are both counted even if equal. Check all partition and tail branches and explicitly bind the outside threshold to the peak.", "by": "critic-E002", "blocking": false}, "time": "2026-12-22T13:44:50Z"}
+{"close": {"verdict": "pass", "by": "critic-E002", "why": "Both readers checked the algebra, uniqueness and the tails. Full grid and Arb replay and false-bound controls passed. Wording clarified."}, "time": "2026-12-22T13:44:50Z"}

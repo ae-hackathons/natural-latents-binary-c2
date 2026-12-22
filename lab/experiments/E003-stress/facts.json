@@ -1,0 +1,50 @@
+{
+ "grid_pass": {
+  "versions": [
+   {
+    "value": 3,
+    "source": "stress.log",
+    "time": "2026-12-22T13:46:25Z",
+    "by": "runner-E003",
+    "seeds": 3,
+    "sha256": "3010ecbeb5c48791a8f817c21564ee0d088f77747c1924f9788e1e99668aa71c"
+   }
+  ]
+ },
+ "arb_pass": {
+  "versions": [
+   {
+    "value": 3,
+    "source": "stress-arb.log",
+    "time": "2026-12-22T13:46:25Z",
+    "by": "runner-E003",
+    "seeds": 3,
+    "sha256": "1e65df417197f172b5504df9aebfabdeeae1d3fdcb15af9a93429cf0a375908a"
+   }
+  ]
+ },
+ "encoders": {
+  "versions": [
+   {
+    "value": 256,
+    "source": "stress.py",
+    "time": "2026-12-22T13:46:25Z",
+    "by": "runner-E003",
+    "seeds": 3,
+    "sha256": "3bf361e4a1a95ff3ffd6a1f61500d113eba1e5e28d08167abe96fd903bd497c0"
+   }
+  ]
+ },
+ "ties": {
+  "versions": [
+   {
+    "value": 40,
+    "source": "stress.log",
+    "time": "2026-12-22T13:46:25Z",
+    "by": "runner-E003",
+    "seeds": 3,
+    "sha256": "3010ecbeb5c48791a8f817c21564ee0d088f77747c1924f9788e1e99668aa71c"
+   }
+  ]
+ }
+}

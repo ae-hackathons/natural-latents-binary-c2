@@ -1,0 +1,45 @@
+{
+ "registered_at": "2026-12-22T13:45:36Z",
+ "by": "runner-E003",
+ "question": "Can independent domain covers and relabelings reproduce both bounds?",
+ "kill": "Any coverage gap, alternative cheaper code, violated sign or negative control failure.",
+ "design": "Replay the proof with altered splits, all labeled encoders and a direct entropy computation from an explicit auxiliary. The original calculation has already been seen.",
+ "design_fields": {
+  "model": "Same binary laws and objective as E002.",
+  "assumptions": "The prior analytic lemmas are shared. Random seeds vary verification paths and label permutations only.",
+  "prediction": "For seeds 7, 104729 and 991, every full certificate passes and every direct ratio is inside the claimed interval.",
+  "data_for_check": "New exhaustive box covers with cuts in the middle third and randomized order of cells for the 256 labeled codes. Require the false outer threshold 1.6 to fail."
+ },
+ "template": "theory",
+ "ladder": [
+  {
+   "step": 0,
+   "question": "Derive the prediction",
+   "go": "a number or shape that data can check"
+  },
+  {
+   "step": 1,
+   "question": "Check it against data",
+   "go": "the registered match criterion"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Each altered complete cover certifies the same universal upper bound and rejects the false threshold.",
+   "claim": "N01.C1",
+   "prior": 0.95,
+   "sense": "supports",
+   "registered_at": "2026-12-22T13:45:36Z"
+  },
+  {
+   "id": "H2",
+   "statement": "Direct auxiliary entropy and all labeled deterministic encoders reproduce the extremal ratio within the stated interval for every permutation tested.",
+   "claim": "N01.C2",
+   "prior": 0.94,
+   "sense": "supports",
+   "registered_at": "2026-12-22T13:45:36Z"
+  }
+ ],
+ "amendments": []
+}

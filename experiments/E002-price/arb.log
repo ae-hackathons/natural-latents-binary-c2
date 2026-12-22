@@ -1,0 +1,9 @@
+peak [0.10980780979351126268 +/- 3.68e-21] [0.0247172988684502008 +/- 4.56e-20] ratio [1.8183762015524458 +/- 3.99e-17]
+Counter({'local': 68})
+seam intervals 5
+through 50 {'one': 170, 'two': 9, 'constant': 140}
+through 100 {'one': 229, 'two': 22, 'constant': 186}
+through 107 {'one': 255, 'two': 24, 'constant': 194}
+through 113 {'one': 289, 'two': 54, 'constant': 202, 'peak': 14}
+through 140 {'one': 318, 'two': 70, 'constant': 216, 'peak': 14}
+All certificate checks passed.

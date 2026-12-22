@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The cost of determinism for two bits</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#142c38;font:16px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{max-width:990px;margin:0 auto;padding:32px 5%}header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;border-bottom:1px solid #b4c2bd;padding-bottom:13px;font-size:13px;color:#36605a}
+a{color:#00665e}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.11;margin:.65em 0 .35em}h1{font-size:clamp(29px,4.5vw,50px);letter-spacing:-.025em}h2{font-size:24px}p{max-width:78ch;margin:.6em 0 1.15em}
+#chart{display:block;max-width:100%;width:100%;height:auto}figure{margin:22px 0 10px;background:#fff;border:1px solid #ccd6d2;padding:10px 10px 18px}figcaption{font-size:14px;padding:0 15px}label{font-weight:550}input{width:100%;accent-color:#00695f;cursor:pointer}button{background:white;color:#00695f;border:1px solid #9ab1aa;border-radius:4px;padding:7px 11px;font:inherit;cursor:pointer}button:hover{background:#edf5ef}.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.tools label{margin-right:auto}
+.tables{display:grid;grid-template-columns: 1fr 1.5fr;gap:34px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}th,td{font-weight:400;text-align:right;padding:6px 3px;border-bottom:1px solid #d0dad5}th{text-align:left}thead th{font-size:12px;text-align:right}td:last-child{padding-left:12px}.best{color:#00685f;font-weight:bold;background:#dcf1e9}output{font-variant-numeric:tabular-nums}#val{font:30px Georgia;color:#00685f}footer{margin-top:32px;border-top:1px solid #b4c2bd;border-bottom:none;padding-top:14px}
+@media(max-width:700px){.tables{grid-template-columns:1fr;gap:8px}main{padding:16px 4%}figure{margin-inline:-6px;padding-inline:0}.tools label{width:100%}#chart{min-height:130px}body{font-size:15px}}
+</style></head><body><main>
+<header><span>BINARY RESEARCH LAB &nbsp; / &nbsp; INFORMATION THEORY</span><a href="BinaryLatents.pdf">Read the proof ↗</a></header>
+<h1>How expensive is a deterministic explanation?</h1>
+<p>For two bits, the worst case costs <b>1.8183762 times</b> as much as the best randomized explanation. The highest price occurs when the two bits disagree equally often in either direction but one kind of agreement is slightly more common.</p>
+<figure><svg id="chart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 268" role="img" aria-label="Cost ratio rises gently with diagonal imbalance to a peak of 1.8183762, then falls as the singleton becomes cheaper."></svg>
+<figcaption><div class="tools"><label for="x">Half the diagonal gap &nbsp; <output id="now"></output></label><button id="sym">Symmetric</button><button id="top">Peak</button><button id="past">Past peak</button></div>
+<input id="x" type="range" min="0" max="0.0252" step="any" value="0.0247172988684502" aria-label="Half the diagonal probability gap"></figcaption></figure>
+<div class="tables"><section><h2>Joint probability</h2>
+<table><thead><tr><th></th><th>V = 0</th><th>V = 1</th></tr></thead><tbody id="law"></tbody></table><h2>Cost ratio</h2><output id="val"></output></section>
+<section><h2>Explanation costs</h2><table><thead><tr><th style="text-align:left">Strategy</th><th>Score in nats</th></tr></thead><tbody id="scores"></tbody></table><p id="status"></p></section></div>
+<h2>Why the peak shifts</h2>
+<p>The slider follows tables where saying nothing and reporting either bit cost the same. Moving away from symmetry initially increases the ratio to the best randomized score. At the peak, a fourth strategy ties them. It reports only whether both bits are one. Past that point this strategy becomes cheaper, so the ratio falls.</p>
+<p>The score adds the dependence left unexplained to the information about the explanation lost when either bit is hidden. A smaller score is better. The curve magnifies a narrow range to show the switch. It is a numerical illustration along one path. The proof checks the entire set of binary tables.</p>
+<footer><a href="https://github.com/AlexisOlson/stochastic-to-deterministic-latents/issues/17">Seinari’s symmetric prediction</a><a href="https://github.com/AlexisOlson/stochastic-to-deterministic-latents/blob/a35ae22836c09c400c4b071cb752187a94f88237/docs/binary-stochastic-optimum.md">Olson’s optimal stochastic score</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), peak=.0247172988684502, end=.0252;
+const e=t=>t>0?-t*Math.log(t):0,h=t=>e(t)+e(1-t);
+function solve(lo,hi,positive){for(let j=0;j<58;j++){let mid=(lo+hi)/2;if(positive(mid))hi=mid;else lo=mid}return(lo+hi)/2}
+function entropy(p,labels){let bins={}; p.forEach((w,i)=>{let k=labels.map(row=>row[i]).join('');bins[k]=(bins[k]||0)+w});return Object.values(bins).reduce((s,t)=>s+e(t),0)}
+const codes=[];function add(g){if(g.length===4){codes.push(g);return}for(let j=0;j<=Math.max(...g)+1;j++)add(g+j)}
+add("0")
+function data(x){
+ const M=h(.5+x),v=solve(.108,.112,v=>e((1-v)/2+x)+e((1-v)/2-x)+2*e(v/2)>1.5*M);
+ const s=1-v,a=s/2+x,b=v/2,d=s/2-x,p=[a,b,b,d],J=p.reduce((s,t)=>s+e(t),0);
+ const u=solve(v,s/2,u=>u*u*(u-v)>b*b*(u+s)),A=(s+Math.sqrt(s*s-4*u*u))/2;
+ const tau=2*(J-M)-3*(e(A)+e(s-A)+2*e(b))+4*h(A+b);
+ const costs=codes.map(g=>2*entropy(p,[g,'0011'])+2*entropy(p,[g,'0101'])-entropy(p,[g])-2*M-J);
+ const T=Math.min(...costs);
+ return {p,T,tau,costs,ratio:T/tau}
+}
+const X=x=>105+675*x/end,Y=r=>208-162*(r-1.8177)/.0008;
+let svg='<rect width="810" height="268" fill="white"/><g font-family="Arial, sans-serif" font-size="15" fill="#25454d"><text x="105" y="23" font-weight="bold">Deterministic cost / stochastic cost</text>';
+for(let t of [1.8178,1.8180,1.8182,1.8184])svg+='<path d="M105 '+Y(t)+'H780" stroke="#d8e2df"/><text x="92" y="'+(Y(t)+5)+'" text-anchor="end">'+t.toFixed(4)+'</text>';
+for(let t of [0,.005,.01,.015,.02,.025])svg+='<text x="'+X(t)+'" y="227" text-anchor="middle">'+t.toFixed(3)+'</text>';
+svg+='<text x="442" y="255" text-anchor="middle">Half the diagonal gap</text>';
+function path(xs,stroke){return '<polyline fill="none" stroke="'+stroke+'" stroke-width="3.5" points="'+xs.map(x=>X(x)+','+Y(data(x).ratio)).join(' ')+'"/>'}
+svg+=path(Array.from({length:126},(_,i)=>i*peak/125),'#00695f')+path([peak,end],'#ba512b')
+svg+='<text x="118" y="147">Symmetric  1.8179170</text><text x="744" y="46" text-anchor="end">Four codes tie  1.8183762</text></g>';
+el('chart').innerHTML=svg+'<circle id="dot" r="6.7" fill="#112c39" stroke="white" stroke-width="2.4"/>';
+function show(x){
+ const {p,T,tau,costs,ratio}=data(x);
+ el('dot').setAttribute('cx',X(x));el('dot').setAttribute('cy',Y(ratio));
+ el('now').textContent=x.toFixed(7);el('val').textContent=ratio.toFixed(9);
+ el('law').innerHTML=[0,1].map(i=>'<tr><th>U = '+i+'</th><td>'+p[2*i].toFixed(7)+'</td><td>'+p[2*i+1].toFixed(7)+'</td></tr>').join('');
+ const vals=[['Constant',costs[0]],['Report U',costs[codes.indexOf('0011')]],['Report V',costs[codes.indexOf('0101')]],['Flag (1, 1)',costs[1]],['Best of 11 remaining codes',Math.min(...costs.filter((v,i)=>!['0000','0001','0011','0101'].includes(codes[i])))],['Best randomized',tau]]
+ el('scores').innerHTML=vals.map(([name,value])=>'<tr class="'+(Math.abs(T-value)<1e-10?'best':'')+'"><th>'+name+'</th><td>'+value.toFixed(9)+'</td></tr>').join('');
+ el('status').textContent=costs.filter(v=>Math.abs(T-v)<1e-10).length===4?'All four highlighted strategies tie.':x<peak?'The constant and the two bit reports tie.':'Flagging (1, 1) is cheapest among deterministic strategies.'
+}
+el('x').oninput=e=>show(+e.target.value);
+for(let [id,v] of [['sym',0],['top',peak],['past',end]])el(id).onclick=()=>{el('x').value=v;show(v)}
+show(peak)
+</script></body></html>

@@ -1,0 +1,529 @@
+Replay of the BinaryLatents Lean results
+date: 2026-12-22T14:33Z
+toolchain: leanprover/lean4:v4.33.0-rc2   Lean (version 4.33.0-rc2, arm64-apple-darwin24.6.0, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+dependencies (lake-manifest.json):
+   stochastic_to_deterministic_latents a35ae22836c09c400c4b071cb752187a94f88237
+   stoch_to_det 299c75264b07db05eab8e6d232ef88e0988f4790
+   mathlib 51e6992efd06126df61a496bebf8f49482a4e129
+   plausible 123d15766ba49356c02ebad2a4462dfe12d79899
+   LeanSearchClient f5c090429dff3cf66cb65562526c9ea6e8edfbcb
+   importGraph bb3469a87774349fe01898d8bf2fc6a1ce6411ca
+   proofwidgets 222c58dad7706a6e7cae46c0edd65ea881d3ee27
+   aesop 7db8190085343afde2f5d2cdcc9bac719b6ec02c
+   Qq ef42f8944eaf5b6cbfbe75d1917d824c7dd6cf33
+   batteries 76e1c118b0700b4ceafe99532e887d6431625e1a
+   Cli 1319485273bf87833fa472afbcefdedecb16b45f
+dependency sources modified: 0 files
+
+line counts:
+       199 BinaryLatents/CodeScore.lean
+       186 BinaryLatents/LogBounds.lean
+       265 BinaryLatents/Lower.lean
+       650 total
+
+lines using sorry/admit/axiom/native_decide/ofReduceBool in .lean files: 0
+
+$ rm -rf .lake/build && lake build BinaryLatents
+⚠ [2227/2422] Replayed stoch_to_det.Entropy
+warning: stoch_to_det/Entropy.lean:91:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: stoch_to_det/Entropy.lean:97:26: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: stoch_to_det/Entropy.lean:288:14: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [2229/2422] Replayed stoch_to_det.Functionals
+warning: stoch_to_det/Functionals.lean:77:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Functionals.lean:85:0: automatically included section variable(s) unused in theorem `stoch_to_det.Latent.joint_isPMF`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Functionals.lean:147:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Functionals.lean:146:0: automatically included section variable(s) unused in theorem `stoch_to_det.Latent.const_isDet`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Functionals.lean:150:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Functionals.0.stoch_to_det.Latent.Hvar_const_joint_equiv`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Functionals.lean:423:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: stoch_to_det/Functionals.lean:416:17: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: stoch_to_det/Functionals.lean:557:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2337/2422] Replayed stoch_to_det.Envelope
+warning: stoch_to_det/Envelope.lean:40:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.Latent.push_fst_joint`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:114:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: stoch_to_det/Envelope.lean:313:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Envelope.lean:347:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.conditionedComp_isPMF`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:374:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.push_mul_conditionedComp`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:420:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: stoch_to_det/Envelope.lean:418:18: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: stoch_to_det/Envelope.lean:566:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: stoch_to_det/Envelope.lean:563:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.Latent.exists_comp_ne_zero`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:582:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.Latent.activeIndex_spec`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:617:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.Latent.sum_joint_fiber`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:657:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.Latent.mixture_eq_joint_of_active`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:670:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.Latent.p_eq_zero_of_no_active`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:822:0: automatically included section variable(s) unused in theorem `stoch_to_det.isCompact_pmfSet`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:864:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Envelope.0.stoch_to_det.continuous_envelopeBarycenter`:
+  [Fintype α]
+  [Fintype β]
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Envelope.lean:923:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: stoch_to_det/Envelope.lean:1012:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: stoch_to_det/Envelope.lean:1052:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Envelope.lean:1053:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Envelope.lean:1047:48: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: stoch_to_det/Envelope.lean:1121:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Envelope.lean:1147:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Envelope.lean:1177:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2473/2702] Replayed stoch_to_det.Duality
+warning: stoch_to_det/Duality.lean:965:18: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: stoch_to_det/Duality.lean:1020:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Duality.0.stoch_to_det.continuous_dualHullBarycenter`:
+  [Fintype α]
+  [Fintype β]
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Duality.lean:1079:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: stoch_to_det/Duality.lean:1170:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: stoch_to_det/Duality.lean:1190:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Duality.0.stoch_to_det.supported_support_self`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Duality.lean:1321:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Duality.0.stoch_to_det.dualDirac_supported`:
+  [Fintype α]
+  [Fintype β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [Fintype β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Duality.lean:1348:17: This simp argument is unused:
+  Prod.snd_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst_add, Pi.add_apply, mul_add, Finset.sum_add_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: stoch_to_det/Duality.lean:1348:31: This simp argument is unused:
+  Prod.fst_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd_add, Pi.add_apply, mul_add, Finset.sum_add_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: stoch_to_det/Duality.lean:1348:45: This simp argument is unused:
+  Pi.add_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd_add, Prod.fst_add, mul_add, Finset.sum_add_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: stoch_to_det/Duality.lean:1395:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Duality.0.stoch_to_det.sum_eq_sum_of_supported`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Duality.lean:1509:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Duality.0.stoch_to_det.restrictTo_supported`:
+  [Fintype α]
+  [Fintype β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [Fintype β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Duality.lean:1514:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Duality.0.stoch_to_det.restrictTo_objective`:
+  [Fintype α]
+  [Fintype β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [Fintype β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Duality.lean:1542:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [2814/2982] Replayed stoch_to_det.Toolkit
+warning: stoch_to_det/Toolkit.lean:53:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Toolkit.0.stoch_to_det.KL_nonneg`:
+  [DecidableEq ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Toolkit.lean:273:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Toolkit.0.stoch_to_det.log_sum_le`:
+  [Fintype ω]
+  [DecidableEq ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ω] [DecidableEq ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Toolkit.lean:569:0: automatically included section variable(s) unused in theorem `stoch_to_det.tv_le_bhattacharyya`:
+  [DecidableEq ω]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ω] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2815/2982] Replayed stoch_to_det.Seed
+warning: stoch_to_det/Seed.lean:227:8: automatically included section variable(s) unused in theorem `_private.stoch_to_det.Seed.0.stoch_to_det.law_supported_support`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: stoch_to_det/Seed.lean:332:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:354:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:361:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:369:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: stoch_to_det/Seed.lean:375:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: stoch_to_det/Seed.lean:441:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:443:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:496:33: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: stoch_to_det/Seed.lean:563:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:584:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:586:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:590:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:844:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:900:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: stoch_to_det/Seed.lean:2084:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: stoch_to_det/Seed.lean:2826:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:2827:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:2875:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:2904:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: stoch_to_det/Seed.lean:3379:0: automatically included section variable(s) unused in theorem `stoch_to_det.push_latent_fst_joint_local`:
+  [DecidableEq α]
+  [DecidableEq β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] [DecidableEq β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2978/2982] Built BinaryLatents.CodeScore (3.0s)
+✔ [2979/2982] Built BinaryLatents.LogBounds (3.5s)
+✔ [2980/2982] Built BinaryLatents.Lower (6.7s)
+✔ [2981/2982] Built BinaryLatents (1.8s)
+Build completed successfully (2982 jobs).
+build seconds: 14
+
+$ lake env lean AxiomsCheck.lean
+BinaryLatents.exists_law_ratio_gt : ∃ p,
+  StochasticToDeterministicLatents.IsPMF p ∧
+    18183 / 10000 * StochasticToDeterministicLatents.tau p < StochasticToDeterministicLatents.T p
+BinaryLatents.not_T_le_mul_tau : ¬∀ (p : Fin 2 × Fin 2 → ℝ),
+    StochasticToDeterministicLatents.IsPMF p →
+      StochasticToDeterministicLatents.T p ≤ 18183 / 10000 * StochasticToDeterministicLatents.tau p
+'BinaryLatents.exists_law_ratio_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryLatents.not_T_le_mul_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+def StochasticToDeterministicLatents.T.{u_1, u_2} : {α : Type u_1} →
+  {β : Type u_2} → [Fintype α] → [Fintype β] → [DecidableEq α] → [DecidableEq β] → (α × β → ℝ) → ℝ :=
+fun {α} {β} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β] p =>
+  ⨅ g, StochasticToDeterministicLatents.detScore p g
+def StochasticToDeterministicLatents.detScore.{u_1, u_2} : {α : Type u_1} →
+  {β : Type u_2} →
+    [inst : Fintype α] →
+      [inst_1 : Fintype β] →
+        [DecidableEq α] → [DecidableEq β] → (α × β → ℝ) → StochasticToDeterministicLatents.Code α β → ℝ :=
+fun {α} {β} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β] p g =>
+  StochasticToDeterministicLatents.condMutualInfo Prod.fst Prod.snd g p +
+      StochasticToDeterministicLatents.condEntropy g Prod.fst p +
+    StochasticToDeterministicLatents.condEntropy g Prod.snd p
+@[reducible] def StochasticToDeterministicLatents.tau.{u_1, u_2} : {α : Type u_1} →
+  {β : Type u_2} → [Fintype α] → [Fintype β] → [DecidableEq α] → [DecidableEq β] → (α × β → ℝ) → ℝ :=
+fun {α} {β} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β] p => stoch_to_det.tau p

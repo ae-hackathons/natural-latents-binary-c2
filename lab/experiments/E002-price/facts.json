@@ -1,0 +1,158 @@
+{
+ "predicted": {
+  "versions": [
+   {
+    "value": 1.85,
+    "source": "PREREG.json",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "note": "Strict ceiling predicted in H1",
+    "sha256": "b89a9c8569476b1f436e6de2f7dd83648d60fc06768be6eaea487d652bd0d4af"
+   }
+  ]
+ },
+ "observed": {
+  "versions": [
+   {
+    "value": 1.81837620155245,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "note": "Rounded midpoint of a deterministic interval. No sampling uncertainty.",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ },
+ "certified_lower": {
+  "versions": [
+   {
+    "value": 1.8183762015524,
+    "source": "verify.py",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "7b6528a41c2d253be7effdef88015f3cd42f1c4a54705c089e5b5a3e2998bc98"
+   }
+  ]
+ },
+ "certified_upper": {
+  "versions": [
+   {
+    "value": 1.8183762015525,
+    "source": "verify.py",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "7b6528a41c2d253be7effdef88015f3cd42f1c4a54705c089e5b5a3e2998bc98"
+   }
+  ]
+ },
+ "rational_lower": {
+  "versions": [
+   {
+    "value": 1.818376,
+    "source": "witness.py",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "c55819fbb0a73bc576386579d83d450f3ed0a93806ee6c16a2ef7a7d98d96422"
+   }
+  ]
+ },
+ "tied_codes": {
+  "versions": [
+   {
+    "value": 4,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ },
+ "partitions": {
+  "versions": [
+   {
+    "value": 15,
+    "source": "verify.py",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "7b6528a41c2d253be7effdef88015f3cd42f1c4a54705c089e5b5a3e2998bc98"
+   }
+  ]
+ },
+ "box_count": {
+  "versions": [
+   {
+    "value": 618,
+    "source": "verify.py",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "7b6528a41c2d253be7effdef88015f3cd42f1c4a54705c089e5b5a3e2998bc98"
+   }
+  ]
+ },
+ "diagonal_large": {
+  "versions": [
+   {
+    "value": 0.469813393972,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ },
+ "diagonal_small": {
+  "versions": [
+   {
+    "value": 0.420378796235,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ },
+ "off_diagonal": {
+  "versions": [
+   {
+    "value": 0.054903904897,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ },
+ "gap_away": {
+  "versions": [
+   {
+    "value": 1.816,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ },
+ "deterministic": {
+  "versions": [
+   {
+    "value": 0.34596239634,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ },
+ "stochastic": {
+  "versions": [
+   {
+    "value": 0.19025897724,
+    "source": "PROOF.md",
+    "time": "2026-12-22T13:42:34Z",
+    "by": "runner-E002",
+    "sha256": "5ca1bfa01f23ec3347ff3b6747904078c55b75dbfae83648de7135fed2650423"
+   }
+  ]
+ }
+}

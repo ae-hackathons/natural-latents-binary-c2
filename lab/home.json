@@ -1,0 +1,31 @@
+{
+ "schema": 2,
+ "id": "binary",
+ "title": "The cost of deterministic explanations",
+ "preset": "hackathon",
+ "objective": {
+  "mode": "answer",
+  "horizon": "sprint",
+  "deliverable": "paper",
+  "version": 1,
+  "hash": "3774e9c3edf8",
+  "history": [
+   {
+    "version": 1,
+    "time": "2026-12-21T20:18:00Z",
+    "why": "",
+    "was": {
+     "mode": "explore",
+     "horizon": "sprint",
+     "deliverable": "submission"
+    }
+   }
+  ],
+  "goal": "Solve a meaningful open problem. Determine the sharp cost of replacing a stochastic latent by a deterministic explanation of two binary observations.",
+  "bar": "Prove a sharp value or a strict new bound on all binary laws. Use reproducible certificates and distinguish earlier results."
+ },
+ "policy": {},
+ "limits": {},
+ "budget": {},
+ "detectors": {}
+}

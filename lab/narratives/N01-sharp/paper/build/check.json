@@ -1,0 +1,18 @@
+{
+ "exists": true,
+ "missing_refs": [],
+ "numbers": [],
+ "lint": [],
+ "attribution": {
+  "core_experiments": [
+   "E003"
+  ],
+  "external_share": 0.0,
+  "uncited": [],
+  "warn": false
+ },
+ "review_passed": true,
+ "open_review_points": 0,
+ "figures": [],
+ "checked": "2026-12-22T13:48:19Z"
+}

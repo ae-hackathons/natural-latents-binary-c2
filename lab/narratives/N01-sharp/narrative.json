@@ -1,0 +1,81 @@
+{
+ "schema": 2,
+ "id": "N01",
+ "home": "binary",
+ "slug": "sharp",
+ "title": "Sharp price of deterministic binary latents",
+ "thesis": "A binary observation pair has a worst possible cost ratio strictly below two. The maximizer is a switch between deterministic codes.",
+ "one_line": "Unequal diagonal probabilities give the sharp price for deterministic explanations of binary data.",
+ "why": "A tight universal bound tells us how much quality we lose by requiring the explanation to be reproducible from two observations.",
+ "kill": "A larger certified ratio or a gap in the global upper bound invalidates the proposed optimum.",
+ "scope": "All finite auxiliaries and binary joint laws.",
+ "state": "active",
+ "created": "2026-12-21T20:18:32Z",
+ "objective_version": 1,
+ "budget": {
+  "gpu_hours": 0,
+  "agent_hours": 0,
+  "until": "",
+  "max_experiments": 0
+ },
+ "claims": [
+  {
+   "id": "C1",
+   "statement": "There is a sharp global upper bound below two.",
+   "role": "core",
+   "scope": "Every binary law",
+   "general": false,
+   "strength_bar": {},
+   "still_needed": "",
+   "figure": "",
+   "cut": false,
+   "cut_reason": "",
+   "override": null,
+   "created": "2026-12-21T20:18:32Z"
+  },
+  {
+   "id": "C2",
+   "statement": "An explicit binary law attains the proposed bound.",
+   "role": "core",
+   "scope": "All finite latent alphabets",
+   "general": false,
+   "strength_bar": {},
+   "still_needed": "",
+   "figure": "",
+   "cut": false,
+   "cut_reason": "",
+   "override": null,
+   "created": "2026-12-21T20:18:32Z"
+  }
+ ],
+ "arc": [
+  "C1",
+  "C2"
+ ],
+ "history": [
+  {
+   "time": "2026-12-21T20:18:32Z",
+   "version": 1,
+   "thesis": "A binary observation pair has a worst possible cost ratio strictly below two. The maximizer is a switch between deterministic codes.",
+   "reason": "seeded"
+  }
+ ],
+ "state_history": [
+  {
+   "time": "2026-12-21T20:18:32Z",
+   "state": "seed",
+   "reason": "seeded",
+   "by": "director-binary"
+  },
+  {
+   "time": "2026-12-21T20:19:13Z",
+   "state": "active",
+   "reason": "its first experiment was registered",
+   "by": "runner-E002"
+  }
+ ],
+ "parent": "",
+ "merged_into": "",
+ "pinned": false,
+ "rescored_version": 1
+}

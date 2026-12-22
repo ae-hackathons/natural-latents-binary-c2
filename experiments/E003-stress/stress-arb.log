@@ -1,0 +1,39 @@
+seed 7
+peak [0.10980780979351126268 +/- 3.68e-21] [0.0247172988684502008 +/- 4.56e-20] ratio [1.8183762015524458 +/- 3.99e-17]
+cell order [3, 1, 0, 2] tied labeled maps 40
+Counter({'local': 93})
+seam intervals 4
+through 50 {'one': 189, 'two': 12, 'constant': 138}
+through 100 {'one': 255, 'two': 26, 'constant': 183}
+through 107 {'one': 281, 'two': 30, 'constant': 191}
+through 113 {'one': 316, 'two': 62, 'constant': 195, 'peak': 13}
+through 140 {'one': 344, 'two': 80, 'constant': 206, 'peak': 13}
+through 50 {'one': 244, 'two': 31, 'constant': 163}
+negative control rejected at [(77341796, 77341797), (0, 12), (0, 2)]
+PASS 7
+seed 104729
+peak [0.10980780979351126268 +/- 3.68e-21] [0.0247172988684502008 +/- 4.56e-20] ratio [1.8183762015524458 +/- 3.99e-17]
+cell order [0, 3, 2, 1] tied labeled maps 40
+Counter({'local': 97})
+seam intervals 6
+through 50 {'one': 188, 'two': 12, 'constant': 150}
+through 100 {'one': 252, 'two': 28, 'constant': 200}
+through 107 {'one': 279, 'two': 31, 'constant': 206}
+through 113 {'one': 315, 'two': 61, 'constant': 216, 'peak': 11}
+through 140 {'one': 344, 'two': 80, 'constant': 230, 'peak': 11}
+through 50 {'one': 234, 'two': 27, 'constant': 165}
+negative control rejected at [(77341796, 77341797), (0, 10), (0, 2)]
+PASS 104729
+seed 991
+peak [0.10980780979351126268 +/- 3.68e-21] [0.0247172988684502008 +/- 4.56e-20] ratio [1.8183762015524458 +/- 3.99e-17]
+cell order [2, 0, 3, 1] tied labeled maps 40
+Counter({'local': 90})
+seam intervals 5
+through 50 {'one': 179, 'two': 10, 'constant': 133}
+through 100 {'one': 244, 'two': 23, 'constant': 185}
+through 107 {'one': 270, 'two': 27, 'constant': 194}
+through 113 {'one': 308, 'two': 53, 'constant': 201, 'peak': 1}
+through 140 {'one': 341, 'two': 70, 'constant': 216, 'peak': 1}
+through 50 {'one': 219, 'two': 29, 'constant': 154}
+negative control rejected at [(77341796, 77341797), (0, 12), (0, 2)]
+PASS 991

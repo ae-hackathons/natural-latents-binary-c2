@@ -1,0 +1,45 @@
+{
+ "registered_at": "2026-12-21T20:19:13Z",
+ "by": "runner-E002",
+ "question": "What is the optimal uniform multiplier for binary natural latents?",
+ "kill": "A violating table, uncovered parameter region or unresolved equality excludes a sharp conclusion.",
+ "design": "Use the stochastic contact formula. Bound the minimum of explicit deterministic codes globally and check every partition at a matching law.",
+ "design_fields": {
+  "model": "Binary observations. Finite auxiliaries, sum of three conditional mutual informations, no prescribed cardinality.",
+  "assumptions": "Use Olson’s exact full-support optimum and continuity transfer. Include arbitrary skew, degeneracies and ties.",
+  "prediction": "Sharp constant between 1.8176 and 1.85. Test the symmetric crossover from Seinari against asymmetric perturbations.",
+  "data_for_check": "Analytic proof or certified bounds over all laws, with exhaustive deterministic partition checks at a matching example. Random searches only generate leads."
+ },
+ "template": "theory",
+ "ladder": [
+  {
+   "step": 0,
+   "question": "Derive the prediction",
+   "go": "a number or shape that data can check"
+  },
+  {
+   "step": 1,
+   "question": "Check it against data",
+   "go": "the registered match criterion"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "A uniform sharp upper bound strictly below 1.85 holds, with all edges covered.",
+   "claim": "N01.C1",
+   "prior": 0.8,
+   "sense": "supports",
+   "registered_at": "2026-12-21T20:19:13Z"
+  },
+  {
+   "id": "H2",
+   "statement": "A full support binary law attains the matching ratio strictly above 1.8176 at a tie of two or more deterministic codes.",
+   "claim": "N01.C2",
+   "prior": 0.83,
+   "sense": "supports",
+   "registered_at": "2026-12-21T20:19:13Z"
+  }
+ ],
+ "amendments": []
+}

@@ -1,0 +1,2 @@
+{"id": "V005", "target": "E003", "kind": "design", "time": "2026-12-22T13:45:36Z", "by": "runner-E003"}
+{"close": {"verdict": "pass", "by": "critic-E003", "why": "Use fresh cuts for both local and global tests. Require every leaf to pass. These are software stress checks with shared theory."}, "time": "2026-12-22T13:45:36Z"}

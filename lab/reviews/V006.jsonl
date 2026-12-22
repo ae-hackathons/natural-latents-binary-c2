@@ -1,0 +1,2 @@
+{"id": "V006", "target": "E003", "kind": "result", "time": "2026-12-22T13:46:26Z", "by": "runner-E003"}
+{"close": {"verdict": "pass", "by": "critic-E003", "why": "Checked randomized cuts preserve both halves, new entropy sums enumerate all maps and negative controls reject."}, "time": "2026-12-22T13:46:26Z"}

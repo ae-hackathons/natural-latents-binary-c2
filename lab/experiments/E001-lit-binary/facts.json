@@ -1,0 +1,13 @@
+{
+ "n_sources": {
+  "versions": [
+   {
+    "value": 4,
+    "source": "README.md",
+    "time": "2026-12-22T13:36:27Z",
+    "by": "scout-binary",
+    "sha256": "1b90019da0aa1598005ad7437c24b0b6fcf45d178662dbb0f94053587c6c36f4"
+   }
+  ]
+ }
+}

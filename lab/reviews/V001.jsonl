@@ -1,0 +1,2 @@
+{"id": "V001", "target": "E002", "kind": "design", "time": "2026-12-21T20:19:01Z", "by": "runner-E002"}
+{"close": {"verdict": "pass", "by": "critic-E002", "why": "Require all partitions at the extremizer, full boundary coverage and directed bounds. Test the asymmetric crease."}, "time": "2026-12-21T20:19:13Z"}

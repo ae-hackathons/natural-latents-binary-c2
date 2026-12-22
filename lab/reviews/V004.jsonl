@@ -1,0 +1,2 @@
+{"id": "V004", "target": "N01", "kind": "thesis", "time": "2026-12-22T13:44:50Z", "by": "critic-N01"}
+{"close": {"verdict": "pass", "by": "critic-N01", "why": "The manual tail estimates, strict local argument, domain partition and exhaustive encoder test jointly support the binary theorem. External review remains open."}, "time": "2026-12-22T13:46:26Z"}

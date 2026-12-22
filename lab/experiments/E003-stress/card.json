@@ -1,0 +1,155 @@
+{
+ "schema": 2,
+ "id": "E003",
+ "home": "binary",
+ "slug": "stress",
+ "title": "Does the proof survive randomized subdivisions and arithmetic checks?",
+ "template": "theory",
+ "narrative": "N01",
+ "secondary": [],
+ "serves": [],
+ "pool": false,
+ "explore_deadline": "",
+ "hunch": "",
+ "hunch_id": "",
+ "state": "done",
+ "verdict": "GO",
+ "status": "Registered; step 0 next",
+ "latest": "All checks passed. The three seeds vary the program paths and use the same mathematics.",
+ "next": "Get outside checks of the analytic inputs.",
+ "question": "Can independent domain covers and relabelings reproduce both bounds?",
+ "why": "Test the dependence on box cuts, encoder enumeration and the contact potential evaluation.",
+ "design": "Replay the proof with altered splits, all labeled encoders and a direct entropy computation from an explicit auxiliary. The original calculation has already been seen.",
+ "kill": "Any coverage gap, alternative cheaper code, violated sign or negative control failure.",
+ "kill_met": false,
+ "new_angle": "",
+ "next_test": "",
+ "compute": "",
+ "models": "",
+ "code": [],
+ "jobs": "binary-E003",
+ "depends_on": [],
+ "knowledge": [],
+ "cites": [],
+ "objective_version": 1,
+ "design_fields": {
+  "model": "Same binary laws and objective as E002.",
+  "assumptions": "The prior analytic lemmas are shared. Random seeds vary verification paths and label permutations only.",
+  "prediction": "For seeds 7, 104729 and 991, every full certificate passes and every direct ratio is inside the claimed interval.",
+  "data_for_check": "New exhaustive box covers with cuts in the middle third and randomized order of cells for the 256 labeled codes. Require the false outer threshold 1.6 to fail."
+ },
+ "answers": {
+  "track": "Information theory",
+  "novel": "A robustness test of the same proof, with fresh cuts.",
+  "demo": "Run stress.py and inspect the altered covers, ties and controls."
+ },
+ "plain": {
+  "one_line": "Cross-check the proof with perturbed subdivisions and all labeled encoders.",
+  "findings": [
+   "Three new subdivision schedules pass with both arithmetic implementations. Counting labeled codes independently gives the expected multiplicities at the peak."
+  ],
+  "running": [],
+  "limits": [
+   "Same analytic inputs and test logic. These seeds change verification paths only."
+  ]
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "statement": "Each altered complete cover certifies the same universal upper bound and rejects the false threshold.",
+   "claim": "N01.C1",
+   "prior": 0.95,
+   "sense": "supports",
+   "status": "holds",
+   "result": "All complete covers passed",
+   "qualifier": "",
+   "evidence": [
+    "grid_pass",
+    "arb_pass"
+   ],
+   "seeds": 3,
+   "families": [
+    "integer",
+    "arb"
+   ],
+   "since": "2026-12-22T13:46:26Z",
+   "registered_at": "2026-12-22T13:45:36Z",
+   "post_hoc": false
+  },
+  {
+   "id": "H2",
+   "statement": "Direct auxiliary entropy and all labeled deterministic encoders reproduce the extremal ratio within the stated interval for every permutation tested.",
+   "claim": "N01.C2",
+   "prior": 0.94,
+   "sense": "supports",
+   "status": "holds",
+   "result": "Direct costs reproduce the ratio",
+   "qualifier": "",
+   "evidence": [
+    "encoders",
+    "ties"
+   ],
+   "seeds": 3,
+   "families": [
+    "integer",
+    "arb"
+   ],
+   "since": "2026-12-22T13:46:26Z",
+   "registered_at": "2026-12-22T13:45:36Z",
+   "post_hoc": false
+  }
+ ],
+ "ladder": [
+  {
+   "step": 0,
+   "question": "Derive the prediction",
+   "cost": "hours",
+   "go": "a number or shape that data can check",
+   "approval": "",
+   "outcome": "pass",
+   "note": "Identical bounds predicted for three fresh covers and relabelings.",
+   "at": "2026-12-22T13:45:37Z",
+   "started": "2026-12-22T13:45:37Z"
+  },
+  {
+   "step": 1,
+   "question": "Check it against data",
+   "cost": "varies",
+   "go": "the registered match criterion",
+   "approval": "",
+   "outcome": "pass",
+   "note": "Every seed passed on both arithmetic backends.",
+   "at": "2026-12-22T13:46:25Z",
+   "started": "2026-12-22T13:45:37Z"
+  }
+ ],
+ "validity": {
+  "assumptions_stated": {
+   "result": "pass",
+   "note": "Kept prior theorem inputs fixed. Altered interval splits, entropy computations and permutations.",
+   "at": "2026-12-22T13:46:25Z"
+  },
+  "extra:control": {
+   "result": "pass",
+   "note": "Each run rejected 1.6 through an uncertifiable subbox.",
+   "at": "2026-12-22T13:46:25Z"
+  }
+ },
+ "contributors": [
+  {
+   "kind": "agent",
+   "name": "director-binary",
+   "what": "created"
+  }
+ ],
+ "spent": {
+  "gpu_hours": 0.0,
+  "usd": 0.0
+ },
+ "amendments": 0,
+ "created": "2026-12-22T13:45:13Z",
+ "registered": "2026-12-22T13:45:36Z",
+ "done_at": "2026-12-22T13:46:26Z",
+ "sessions": [],
+ "reached": "done"
+}
